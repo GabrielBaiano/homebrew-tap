@@ -4,7 +4,7 @@ class KeyCaster < Formula
   desc "Lightweight on-screen keystroke displayer for Linux (Wayland, COSMIC, X11)"
   homepage "https://github.com/GabrielBaiano/key-caster"
   url "https://github.com/GabrielBaiano/key-caster/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "1c9f983bd6a2861b2f01d8bed8aa88944cf28b5b3eafab2227b70ce4aafa64fd"
+  sha256 "3fa84d6d6c79bc4ecdcbb3e35e7507143000cbc38113e11997fc3a8446f4cead"
   license "GPL-3.0-or-later"
 
   depends_on :linux
