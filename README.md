@@ -14,7 +14,7 @@ brew install GabrielBaiano/tap/ashen-pomodoro
   <img src="https://raw.githubusercontent.com/GabrielBaiano/ashen-pomodoro/main/docs/media/ashen-logo.gif" alt="ashen-pomodoro" width="220">
 </a>
 
-Soulsborne 3D TrueColor ANSI Pomodoro timer for Linux and macOS terminals (Dark Souls Bonfire, Bloodborne Hunter's Lamp, and Classic Wood Fireplace).
+Soulsborne 3D TrueColor ANSI Pomodoro timer for Linux and macOS terminals.
 
 ```bash
 brew install GabrielBaiano/tap/ashen-pomodoro
